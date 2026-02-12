@@ -1,0 +1,52 @@
+# colehume.com
+
+Personal website and content hub for Young, Smart, & Battling Broke.
+
+Live site: https://your-live-url.com  
+Writing hub: https://your-substack-url.com  
+
+---
+
+## What this is
+
+This site is designed to feel more like a living library than a résumé page.
+
+It surfaces my most recent writing and videos, pulls from Substack as the source of truth, and includes small interactive experiments that reflect how I think about the internet: thoughtful first, playful second.
+
+---
+
+## Core Features
+
+- **Substack-integrated content feed**
+  - Homepage shows latest 4 pieces
+  - “View All” links to full archive
+  - Substack is the canonical publishing layer
+
+- **Rotating quote banner**
+  - Philosophical quotes that shape my thinking
+
+- **Turtle Jump**
+  - A deliberately slow browser game
+  - Alternates between land and underwater modes every 200 score
+  - Bird & fish obstacles
+  - Shell-block mechanic (B key)
+  - Speed increases every 1000 score
+  - Restart screen rotates philosophical quotes
+
+- **A Loving Impact**
+  - Values anchor at the base of the site
+
+---
+
+## Tech Stack
+
+- React
+- Tailwind CSS
+- HTML Canvas (for Turtle Jump)
+- Hosted via Replit
+- Content sourced from Substack (RSS + metadata)
+
+---
+
+## Project Structure
+
